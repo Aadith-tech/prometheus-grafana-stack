@@ -1,0 +1,57 @@
+# ---------------------------
+# Operating System files
+# ---------------------------
+.DS_Store
+Thumbs.db
+
+# ---------------------------
+# Logs and temporary files
+# ---------------------------
+*.log
+*.tmp
+*.temp
+
+# ---------------------------
+# Environment / secrets
+# ---------------------------
+.env
+.env.local
+.env.*.local
+
+# ---------------------------
+# Dependency folders
+# ---------------------------
+node_modules/
+vendor/
+
+# ---------------------------
+# Build outputs
+# ---------------------------
+build/
+dist/
+out/
+bin/
+obj/
+
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+venv/
+*.egg-info/
+
+# ---------------------------
+# IDE / Editor settings
+# ---------------------------
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# ---------------------------
+# Compiled binaries
+# ---------------------------
+*.exe
+*.dll
+*.so

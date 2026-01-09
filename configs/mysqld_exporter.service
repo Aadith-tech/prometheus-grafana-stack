@@ -1,0 +1,17 @@
+[Unit]
+Description=MySQL Exporter
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+User=mysqld_exporter
+Group=mysqld_exporter
+ExecStart=/usr/local/bin/mysqld_exporter \
+  --config.my-cnf=/etc/mysqld_exporter/.my.cnf \
+  --collect.info_schema.processlist \
+  --collect.info_schema.tables \
+  --collect.global_status
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

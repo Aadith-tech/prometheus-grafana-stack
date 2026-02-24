@@ -8,12 +8,6 @@ POSTGRES_EXPORTER_VERSION="0.18.0"
 MYSQLD_EXPORTER_VERSION="0.18.0"
 GRAFANA_VERSION="12.3.1"
 
-# Root check (must run as sudo)
-if [ "$EUID" -ne 0 ]; then
-  echo "[ERROR] Run as root (use sudo)"
-  exit 1
-fi
-
 echo "Starting Monitoring Stack Installation"
 
 # System update + prereqs
@@ -22,7 +16,6 @@ apt install -y wget curl vim net-tools gnupg lsb-release
 
 
 # Install Node Exporter
-
 echo "Installing Node Exporter v$NODE_EXPORTER_VERSION..."
 useradd --no-create-home --shell /bin/false node_exporter 2>/dev/null || true
 cd /tmp
@@ -51,7 +44,6 @@ echo "Node Exporter installed"
 
 
 # Install PostgreSQL and PostgreSQL Exporter
-
 echo "Installing PostgreSQL..."
 apt install -y postgresql postgresql-contrib
 systemctl enable --now postgresql

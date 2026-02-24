@@ -2,7 +2,6 @@
 Description=MySQL Exporter
 Wants=network-online.target
 After=network-online.target
-
 [Service]
 User=mysqld_exporter
 Group=mysqld_exporter

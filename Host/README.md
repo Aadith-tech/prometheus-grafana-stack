@@ -1,11 +1,11 @@
 # Prometheus + Grafana Monitoring Stack
 
-## 📋 Task Objective
+## Task Objective
 Set up a complete monitoring stack to monitor PostgreSQL, MySQL, and System Metrics using Prometheus for metrics collection and Grafana for dashboard visualization.
 
 ---
 
-## 🏗️ Infrastructure Setup
+## Infrastructure Setup
 
 ### EC2 Instance Details
 - **Instance Type:** t3.medium
@@ -26,7 +26,7 @@ Port 9104 - MySQL Exporter
 
 ---
 
-## 🚀 Installation Commands
+## Installation Commands
 
 ### Step 1: System Update
 ```bash
@@ -161,7 +161,7 @@ sudo systemctl enable grafana-server
 
 ---
 
-## ⚙️ Configuration Files
+## Configuration Files
 
 All configuration files are located in the `configs/` directory:
 
@@ -198,7 +198,7 @@ All service files follow the same pattern:
 
 ---
 
-## 🎨 Grafana Dashboard Setup
+## Grafana Dashboard Setup
 
 ### Access Grafana
 ```
@@ -234,7 +234,7 @@ Default Login:
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 ### 1. Prometheus Targets - All UP ✅
 ![Prometheus Targets](screenshots/1-prometheus-targets.png)
@@ -274,7 +274,7 @@ MySQL database metrics:
 
 ---
 
-## ✅ Verification Commands
+## Verification Commands
 
 ```bash
 # Check all services are running
@@ -283,9 +283,6 @@ sudo systemctl status postgres_exporter
 sudo systemctl status mysqld_exporter
 sudo systemctl status prometheus
 sudo systemctl status grafana-server
-
-# Check all ports are listening
-sudo netstat -tlnp | grep -E '9090|9100|9104|9187|3000'
 
 # Test metrics endpoints
 curl http://localhost:9100/metrics  # Node Exporter
@@ -314,7 +311,7 @@ curl http://localhost:9090/metrics  # Prometheus
 
 ---
 
-## 🔍 Access URLs
+## Access URLs
 
 ```
 Prometheus: http://YOUR_EC2_IP:9090
